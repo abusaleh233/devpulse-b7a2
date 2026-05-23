@@ -10,7 +10,7 @@ Live Deployment (Public):https://devpulse-beige.vercel.app/
 
 # 📂 GitHub Repository
 
-https://github.com/yourusername/devpulse
+https://github.com/abusaleh233/devpulse-b7a2
 
 
 # 📌 Project Overview
